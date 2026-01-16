@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: node-app-config
+data:
+  DB_HOST: "mongo-service"
+  DB_NAME: "production_db"

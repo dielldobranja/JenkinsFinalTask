@@ -3,16 +3,16 @@ version: '3.8'
 services:
   node-app:
     build: .
-    restart: always # Step 6: Restart Policy
+    restart: always 
     ports:
       - "3000:3000"
-    environment: # Step 5: Environment Variables
+    environment: 
       - MONGO_URI=mongodb://mongo:27017/task_db
     depends_on:
       - mongo
 
   mongo:
     image: mongo:latest
-    restart: always # Step 6: Restart Policy
+    restart: always 
     ports:
-      - "27018:27017" # Maps Mac port 27018 to Docker port 27017
+      - "27018:27017" 
